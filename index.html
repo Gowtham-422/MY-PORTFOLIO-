@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <!-- CSS: Controls colors, fonts, spacing, and layout -->
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 40px 0 32px;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    h1 {
+      font-size: 2.4rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 1.15rem;
+      color: #38bdf8;
+      margin-bottom: 16px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 12px;
+      padding: 8px 16px;
+      background-color: #1e293b;
+      color: #ffffff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.95rem;
+    }
+
+    .links a:hover {
+      background-color: #38bdf8;
+      color: #0f172a;
+    }
+
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid #1e293b;
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: #ffffff;
+      margin-bottom: 16px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background-color: #1e293b;
+      color: #cbd5e1;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .project-card {
+      background-color: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+    }
+
+    .project-card h3 {
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .project-card p {
+      color: #94a3b8;
+      margin-bottom: 10px;
+    }
+
+    .project-card a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      color: #64748b;
+      padding-top: 28px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<!-- HTML: Controls the actual words and sections on the page -->
+<body>
+  <div class="container">
+
+    <!-- EDIT HERE: Your Name, Role, and Links -->
+    <header>
+      <h1>GOWTHAM</h1>
+      <p class="subtitle">Software Developer &amp; Cloud Learner</p>
+      <p style="margin-bottom: 20px; color: #cbd5e1;">
+        I build clean software and learn modern cloud infrastructure step by step.
+      </p>
+      <div class="links">
+        <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+        <a href="mailto:you@example.com">Email Me</a>
+      </div>
+    </header>
+
+    <!-- EDIT HERE: Your Skills -->
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="tag">C / C++</span>
+        <span class="tag">Data Structures &amp; Algorithms</span>
+        <span class="tag">HTML &amp; CSS</span>
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">AWS S3 &amp; CloudFront</span>
+      </div>
+    </section>
+
+    <!-- EDIT HERE: Your Projects -->
+    <section>
+      <h2>Projects</h2>
+
+      <div class="project-card">
+        <h3>Cloud-Hosted Portfolio Website</h3>
+        <p>
+          Static portfolio hosted privately on AWS S3, delivered over HTTPS via CloudFront,
+          and automatically deployed using GitHub Actions.
+        </p>
+        <a href="https://github.com/yourusername/my-portfolio" target="_blank">View Code</a>
+      </div>
+
+      <div class="project-card">
+        <h3>Project Two Title</h3>
+        <p>
+          Write 1-2 sentences describing what this project solves and which tools or language you used.
+        </p>
+        <a href="https://github.com/yourusername" target="_blank">View Code</a>
+      </div>
+    </section>
+
+    <footer>
+      Built and hosted on AWS S3 + CloudFront
+    </footer>
+
+  </div>
+</body>
+</html>
